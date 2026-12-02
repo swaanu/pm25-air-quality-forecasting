@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.check_submission_result.json
+.DS_Store
+Thumbs.db
